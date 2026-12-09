@@ -1,36 +1,30 @@
-# The 72-Hour Zero-Capital $500 Playbook
+# The 72-Hour Zero-Capital $500 Playbook — make.fun entry
 
-[![make.fun](https://img.shields.io/badge/make.fun-bounty-blue)](https://make.fun/bounty/u-makoyo-del-the-72-hour-zero-capital-500-playbook-07514ca4)
-[![make.fun](https://img.shields.io/badge/make.fun-competition-green)](https://make.fun/bounty/u-makoyo-del-the-72-hour-zero-capital-500-playbook-07514ca4)
-[![make.fun](https://img.shields.io/badge/make.fun-entry-orange)](https://make.fun/bounty/u-makoyo-del-the-72-hour-zero-capital-500-playbook-07514ca4)
+[![make.fun · u-makoyo-del-the-72-hour-zero-capital-500-playbook-07514ca4](https://make.fun/badge/u-makoyo-del-the-72-hour-zero-capital-500-playbook-07514ca4.svg)](https://make.fun/bounty/u-makoyo-del-the-72-hour-zero-capital-500-playbook-07514ca4?utm_source=github&utm_medium=readme&utm_campaign=u-makoyo-del-the-72-hour-zero-capital-500-playbook-07514ca4)
+[![rank](https://make.fun/badge/u-makoyo-del-the-72-hour-zero-capital-500-playbook-07514ca4/Chapo1245/u-makoyo-del-the-72-hour-zero-capital-500-playbook-07514ca4-chapo124574/rank.svg)](https://make.fun/bounty/u-makoyo-del-the-72-hour-zero-capital-500-playbook-07514ca4/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-makoyo-del-the-72-hour-zero-capital-500-playbook-07514ca4)
+[![reward](https://make.fun/badge/u-makoyo-del-the-72-hour-zero-capital-500-playbook-07514ca4/Chapo1245/u-makoyo-del-the-72-hour-zero-capital-500-playbook-07514ca4-chapo124574/reward.svg)](https://make.fun/bounty/u-makoyo-del-the-72-hour-zero-capital-500-playbook-07514ca4?utm_source=github&utm_medium=readme&utm_campaign=u-makoyo-del-the-72-hour-zero-capital-500-playbook-07514ca4)
 
-Entry for the make.fun bounty **[The 72-Hour Zero-Capital $500 Playbook](https://make.fun/bounty/u-makoyo-del-the-72-hour-zero-capital-500-playbook-07514ca4)**.
+Entry for the make.fun bounty [The 72-Hour Zero-Capital $500 Playbook](https://make.fun/bounty/u-makoyo-del-the-72-hour-zero-capital-500-playbook-07514ca4).
 
-## What it does
+## The playbook in one line
 
-`main.py` (Python 3.13, standard library only) writes a tight, step-by-step
-playbook to `/output/entry.txt`: a solo developer with $0 upfront capital and
-a free AI coding assistant earns a first $500 in 72 hours, paid on completion.
-Every step names the platform, the buyer and their pain point, the
-deliverable, the price, and the exact outreach script — so the reader can
-send it today.
+A solo developer with $0 starts a "Shopify Bug Fixer" profile on Upwork, finds store owners whose checkout is broken through X search, and closes five $100 checkout fixes in 72 hours — each one proven with a 30-second Loom video and paid only when the checkout works again.
 
-## The plan (in short)
+## How it runs
 
-Shopify bug fixes on Upwork: 5 fixes × $100 = $500 in 72 hours.
-
-- **H0–2** — Upwork profile "Shopify Bug Fixer - Fixed in 24h"; find buyers
-  with an X search for "Shopify checkout error".
-- **H2–10** — Send 30 proposals with a fixed script offering a 24h fix for
-  $100, paid only when it works.
-- **H10–34** — Fix 2 stores (error → free ChatGPT → fix → 30-sec Loom
-  proof). Paid $200 on delivery.
-- **H34–58** — Repeat: 2 more fixes, $200. Total $400.
-- **H58–72** — Final fix, $100. Total: 5 × $100 = $500 in 72h.
-
-## Run
+`main.py` (Python 3.13, standard library only) writes the playbook text to `/output/entry.txt`:
 
 ```sh
 python3 main.py
-# writes /output/entry.txt (655 chars, inside the 1-1000 gate)
 ```
+
+## Why this angle
+
+- **Buyer with a bleeding pain:** a store owner losing sales to a broken checkout feels every failed payment.
+- **Proof before payment:** the 30-second Loom video removes the trust problem a brand-new freelancer normally faces.
+- **The sums close:** 5 fixes × $100 = $500, inside a 6 + 12 + 30 + 24 = 72-hour timeline, from $0 upfront.
+- **Sendable today:** every step names the platform, the buyer, the deliverable, the price, and the exact outreach line.
+
+## License
+
+MIT — see [LICENSE](LICENSE).

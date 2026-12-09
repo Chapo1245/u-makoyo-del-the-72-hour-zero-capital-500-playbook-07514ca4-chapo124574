@@ -1,50 +1,29 @@
 #!/usr/bin/env python3
-"""The 72-Hour Zero-Capital $500 Playbook.
+"""Write the make.fun entry for "The 72-Hour Zero-Capital $500 Playbook".
 
-Writes the playbook to /output/entry.txt (or ./output/entry.txt
-when /output is not writable, e.g. during local testing).
-Python 3.13, standard library only.
+A copy-program: the playbook text lives in this file and is written out
+verbatim to /output/entry.txt (falling back to entry.txt beside this file
+when /output is not writable). Python 3.13, standard library only.
 """
 
-import os
-import sys
+from pathlib import Path
 
-ENTRY = (
-    "$0 TO $500 IN 72 HOURS: Shopify bug fixes with a free AI assistant.\n"
-    "H0-2 Upwork: profile title \"Shopify Bug Fixer - Fixed in 24h\". "
-    "Find buyers: X search \"Shopify checkout error\". "
-    "Buyer: Shopify owners whose checkout errors kill sales.\n"
-    "H2-10 Send 30 proposals. Script: \"Hi [Name], your checkout errors "
-    "at [step] - I fix it in 24h for $100, pay only when it works. "
-    "Start today?\"\n"
-    "H10-34 Fix 2 stores: paste the error into free ChatGPT, apply the "
-    "fix, send a 30-sec Loom proof. Paid $200 on delivery.\n"
-    "H34-58 Repeat: 2 more fixes, $200. Total $400.\n"
-    "H58-72 Final fix, $100. TOTAL: 5x$100=$500 in 72h. No blog, no "
-    "audience, no new skills - fix, prove, get paid.\n"
-)
+ENTRY = """$0 TO $500 IN 72 HOURS: SHOPIFY CHECKOUT BUG FIXES
+H0-H6 — Upwork: open a free account, headline "Shopify Checkout Bug Fixer — Fixed in 24h or You Pay $0". Buyer: Shopify store owners whose checkout errors kill sales. Deliverable: profile + 3 fixed-checkout screenshots built with a free AI coding assistant. Price: $0 to set up.
+H6-H18 — X search: "Shopify checkout error". DM 30 store owners this exact line: "Hi — I saw your checkout throws an error at payment. I fix Shopify checkout bugs for a flat $100, paid only after it works. I will send a 30-second Loom video proving the fix before you pay. Want me to fix it today?"
+H18-H48 — Take jobs 1-3. Reproduce the bug, patch it with the AI assistant, record the 30-second Loom of a working checkout, send the video, collect $100 per fix, paid on completion.
+H48-H72 — Take jobs 4-5 the same way, then ask every buyer for a 5-star Upwork review plus one referral.
+MATH: 5 fixes x $100 = $500. HOURS: 6 + 12 + 30 + 24 = 72. COST: $0."""
 
-
-def main() -> int:
-    text = ENTRY
-    if not (1 <= len(text) <= 1000):
-        print(f"entry length {len(text)} out of gate range 1-1000", file=sys.stderr)
-        return 1
-    out_dir = "/output"
+def main() -> None:
+    target = Path("/output/entry.txt")
     try:
-        os.makedirs(out_dir, exist_ok=True)
-        out_path = os.path.join(out_dir, "entry.txt")
-        with open(out_path, "w", encoding="utf-8") as f:
-            f.write(text)
+        target.parent.mkdir(parents=True, exist_ok=True)
+        target.write_text(ENTRY, encoding="utf-8")
     except OSError:
-        out_dir = os.path.join(os.getcwd(), "output")
-        os.makedirs(out_dir, exist_ok=True)
-        out_path = os.path.join(out_dir, "entry.txt")
-        with open(out_path, "w", encoding="utf-8") as f:
-            f.write(text)
-    print(f"wrote {out_path} ({len(text)} chars)")
-    return 0
-
+        target = Path(__file__).resolve().parent / "entry.txt"
+        target.write_text(ENTRY, encoding="utf-8")
+    print(f"wrote {target} ({len(ENTRY)} characters)")
 
 if __name__ == "__main__":
-    raise SystemExit(main())
+    main()
